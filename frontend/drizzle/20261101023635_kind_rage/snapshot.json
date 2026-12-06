@@ -1,0 +1,47 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "3301d5aa-ed24-4629-aa10-5a7daee64535",
+  "prevIds": [
+    "9e8a33db-cdb1-4acb-a8b8-72211e6d7e8c"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "image"
+      ],
+      "writes": [
+        "s|col|public.houses.image",
+        "n|col|public.houses.image",
+        "e|col|public.houses.image"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "image",
+        "type": "varchar(255)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "b6ff7e27-b925-4369-a972-ccaac3cdd6cf",
+  "prevIds": [
+    "f1d831db-558b-47c1-a1df-2bb266dd0b15"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "images"
+      ],
+      "writes": [
+        "s|col|public.houses.images",
+        "n|col|public.houses.images",
+        "e|col|public.houses.images"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "image"
+      ],
+      "writes": [
+        "s|col|public.houses.image",
+        "n|col|public.houses.image",
+        "e|col|public.houses.image"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "images",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"public\",\"houses\",\"image\"]"
+    }
+  ]
+}

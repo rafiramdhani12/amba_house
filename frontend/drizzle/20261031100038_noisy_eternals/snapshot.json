@@ -1,0 +1,90 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "9e8a33db-cdb1-4acb-a8b8-72211e6d7e8c",
+  "prevIds": [
+    "15924368-5733-4ab2-b899-626c70cfb469"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "userId"
+      ],
+      "writes": [
+        "s|col|public.houses.userId",
+        "n|col|public.houses.userId",
+        "e|col|public.houses.userId"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "houses"
+      ],
+      "writes": [
+        "s|fk|public.houses.houses_userId_users_id_fkey",
+        "n|fk|public.houses.houses_userId_users_id_fkey",
+        "e|fk|public.houses.houses_userId_users_id_fkey",
+        "n|con|public.houses.houses_userId_users_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.houses.userId",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "userId",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "houses_userId_users_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "userId"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION",
+        "entityType": "fks"
+      }
+    }
+  ]
+}

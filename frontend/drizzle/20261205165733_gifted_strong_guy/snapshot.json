@@ -1,0 +1,47 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "8a0f95ed-6913-4905-a15e-cfda65784a37",
+  "prevIds": [
+    "b6ff7e27-b925-4369-a972-ccaac3cdd6cf"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "title"
+      ],
+      "writes": [
+        "s|col|public.houses.title",
+        "n|col|public.houses.title",
+        "e|col|public.houses.title"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "title",
+        "type": "varchar(120)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

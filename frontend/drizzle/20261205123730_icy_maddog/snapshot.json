@@ -1,0 +1,441 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "f1d831db-558b-47c1-a1df-2bb266dd0b15",
+  "prevIds": [
+    "3301d5aa-ed24-4629-aa10-5a7daee64535"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "district"
+      ],
+      "writes": [
+        "s|col|public.houses.district",
+        "n|col|public.houses.district",
+        "e|col|public.houses.district"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "maid_bedrooms"
+      ],
+      "writes": [
+        "s|col|public.houses.maid_bedrooms",
+        "n|col|public.houses.maid_bedrooms",
+        "e|col|public.houses.maid_bedrooms"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "maid_bathrooms"
+      ],
+      "writes": [
+        "s|col|public.houses.maid_bathrooms",
+        "n|col|public.houses.maid_bathrooms",
+        "e|col|public.houses.maid_bathrooms"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "floors"
+      ],
+      "writes": [
+        "s|col|public.houses.floors",
+        "n|col|public.houses.floors",
+        "e|col|public.houses.floors"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "electricity_va"
+      ],
+      "writes": [
+        "s|col|public.houses.electricity_va",
+        "n|col|public.houses.electricity_va",
+        "e|col|public.houses.electricity_va"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "price"
+      ],
+      "writes": [
+        "s|col|public.houses.price",
+        "n|col|public.houses.price",
+        "e|col|public.houses.price"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "predicted_price"
+      ],
+      "writes": [
+        "s|col|public.houses.predicted_price",
+        "n|col|public.houses.predicted_price",
+        "e|col|public.houses.predicted_price"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "market_segment"
+      ],
+      "writes": [
+        "s|col|public.houses.market_segment",
+        "n|col|public.houses.market_segment",
+        "e|col|public.houses.market_segment"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "createdAt"
+      ],
+      "writes": [
+        "s|col|public.houses.createdAt",
+        "n|col|public.houses.createdAt",
+        "e|col|public.houses.createdAt"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "electricity"
+      ],
+      "writes": [
+        "s|col|public.houses.electricity",
+        "n|col|public.houses.electricity",
+        "e|col|public.houses.electricity"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "facilities"
+      ],
+      "writes": [
+        "s|col|public.houses.facilities",
+        "n|col|public.houses.facilities",
+        "e|col|public.houses.facilities"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "furnishing"
+      ],
+      "writes": [
+        "s|col|public.houses.furnishing",
+        "n|col|public.houses.furnishing",
+        "e|col|public.houses.furnishing"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "houses",
+        "userId"
+      ],
+      "writes": [
+        "s|colprop|public.houses.userId.notNull"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public",
+        "n|col|public.houses.userId"
+      ],
+      "sqlHash": "2accfcc46e9fd6b0"
+    },
+    {
+      "statementType": "recreate_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "houses"
+      ],
+      "writes": [
+        "s|fk|public.houses.houses_userId_users_id_fkey",
+        "n|fk|public.houses.houses_userId_users_id_fkey",
+        "e|fk|public.houses.houses_userId_users_id_fkey",
+        "n|con|public.houses.houses_userId_users_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.houses",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.houses.userId",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ],
+      "sqlHash": "1c582c242c5f6ec9"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "district",
+        "type": "varchar(80)",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "maid_bedrooms",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "maid_bathrooms",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "floors",
+        "type": "real",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "electricity_va",
+        "type": "integer",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "price",
+        "type": "bigint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "predicted_price",
+        "type": "bigint",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "market_segment",
+        "type": "varchar(30)",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "houses",
+        "name": "createdAt",
+        "type": "timestamp",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"public\",\"houses\",\"electricity\"]"
+    },
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"public\",\"houses\",\"facilities\"]"
+    },
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"public\",\"houses\",\"furnishing\"]"
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"houses\",\"userId\"]",
+      "set": {
+        "notNull": true
+      }
+    },
+    {
+      "op": "alter",
+      "key": "fks\u0000[\"public\",\"houses\",\"houses_userId_users_id_fkey\"]",
+      "set": {
+        "onDelete": "CASCADE"
+      }
+    }
+  ]
+}

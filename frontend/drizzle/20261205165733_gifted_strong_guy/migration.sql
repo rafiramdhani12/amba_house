@@ -1,0 +1,1 @@
+ALTER TABLE "houses" ADD COLUMN "title" varchar(120);
